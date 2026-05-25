@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Rust Wasm</title>
+</head>
+<body>
+    <script type="module">
+        import init from "./pkg/lab16rust.js";
+
+        async function run() {
+            await init();
+        }
+        run();
+    </script>
+</body>
+</html>
